@@ -1,0 +1,37 @@
+{
+ "total": 6,
+ "rejected": 6,
+ "all_rejected": true,
+ "rows": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "reason": "gate ksr9t-a-2026-12-02 L3 0.0!=0.583"
+  },
+  {
+   "mutation": "gate",
+   "rejected": true,
+   "reason": "gate ksr9t-a-2026-12-02 L3 0.0!=0.1"
+  },
+  {
+   "mutation": "diff",
+   "rejected": true,
+   "reason": "gate ksr9t-a-2026-12-02 L3 0.0!=0.583"
+  },
+  {
+   "mutation": "ci",
+   "rejected": true,
+   "reason": "gate ksr9t-a-2026-12-02 L3 0.0!=0.583"
+  },
+  {
+   "mutation": "class",
+   "rejected": true,
+   "reason": "gate ksr9t-a-2026-12-02 L3 0.0!=0.583"
+  },
+  {
+   "mutation": "hyp",
+   "rejected": true,
+   "reason": "gate ksr9t-a-2026-12-02 L3 0.0!=0.583"
+  }
+ ]
+}

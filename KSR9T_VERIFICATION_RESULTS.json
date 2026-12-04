@@ -1,0 +1,25 @@
+{
+ "passed": false,
+ "errors": [
+  "gate ksr9t-a-2026-12-02 L3 0.0!=0.583",
+  "ksr9t-a-2026-12-02 L3 mean_diff",
+  "ksr9t-a-2026-12-02 L3 ci95",
+  "ksr9t-a-2026-12-02 L3 mde80",
+  "ksr9t-a-2026-12-02 L3 classification",
+  "gate ksr9t-b-2026-12-02 L3 0.0!=0.583",
+  "ksr9t-b-2026-12-02 L3 mean_diff",
+  "ksr9t-b-2026-12-02 L3 ci95",
+  "ksr9t-b-2026-12-02 L3 mde80",
+  "ksr9t-b-2026-12-02 L3 classification",
+  "gate ksr9t-a-2026-12-02 L4 0.0!=0.75",
+  "ksr9t-a-2026-12-02 L4 mean_diff",
+  "ksr9t-a-2026-12-02 L4 ci95",
+  "ksr9t-a-2026-12-02 L4 mde80",
+  "ksr9t-a-2026-12-02 L4 classification",
+  "gate ksr9t-b-2026-12-02 L4 0.0!=0.667",
+  "ksr9t-b-2026-12-02 L4 mean_diff",
+  "ksr9t-b-2026-12-02 L4 ci95",
+  "ksr9t-b-2026-12-02 L4 mde80",
+  "ksr9t-b-2026-12-02 L4 classification"
+ ]
+}

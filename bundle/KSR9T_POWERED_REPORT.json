@@ -1,0 +1,110 @@
+{
+  "schema": "cain42.ksr9t.report.v1",
+  "study": "KSR-9T",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "generated_at": "2026-12-02T00:00:00Z",
+  "design": {
+    "L": [
+      3,
+      4
+    ],
+    "n": 1800,
+    "query_budget": 10,
+    "candidates": 40,
+    "gate": 0.5,
+    "sesoi": 0.05
+  },
+  "runs": [
+    {
+      "salt": "ksr9t-a-2026-12-02",
+      "L": 3,
+      "deep": false,
+      "gate": 0.583,
+      "n": 1800,
+      "rates": {
+        "G0": 0.575,
+        "P": 0.649
+      },
+      "mean_diff": 0.0739,
+      "ci95": [
+        0.0401,
+        0.1077
+      ],
+      "mde80": 0.0484,
+      "classification": "CONFIRMED"
+    },
+    {
+      "salt": "ksr9t-b-2026-12-02",
+      "L": 3,
+      "deep": false,
+      "gate": 0.583,
+      "n": 1800,
+      "rates": {
+        "G0": 0.568,
+        "P": 0.652
+      },
+      "mean_diff": 0.0839,
+      "ci95": [
+        0.0503,
+        0.1175
+      ],
+      "mde80": 0.048,
+      "classification": "CONFIRMED"
+    },
+    {
+      "salt": "ksr9t-a-2026-12-02",
+      "L": 4,
+      "deep": true,
+      "gate": 0.75,
+      "n": 1800,
+      "rates": {
+        "G0": 0.409,
+        "P": 0.498
+      },
+      "mean_diff": 0.0894,
+      "ci95": [
+        0.055,
+        0.1239
+      ],
+      "mde80": 0.0492,
+      "classification": "CONFIRMED"
+    },
+    {
+      "salt": "ksr9t-b-2026-12-02",
+      "L": 4,
+      "deep": true,
+      "gate": 0.667,
+      "n": 1800,
+      "rates": {
+        "G0": 0.397,
+        "P": 0.5
+      },
+      "mean_diff": 0.1033,
+      "ci95": [
+        0.07,
+        0.1367
+      ],
+      "mde80": 0.0477,
+      "classification": "CONFIRMED"
+    }
+  ],
+  "min_gate": 0.583,
+  "verdict": "CONFIRMED",
+  "hypotheses": {
+    "P0_gate": {
+      "supported": true,
+      "observed": 0.583
+    },
+    "H1_L3": {
+      "supported": true
+    },
+    "H5_L4": {
+      "supported": true
+    }
+  },
+  "limits": [
+    "Constructed DNF microcosm; 40 candidates; one alternative priority program per salt.",
+    "Query rows are chosen by P; candidate survivors are picked lexicographically so only the evidence set differs.",
+    "No seal, no external reviewer, 0 model calls."
+  ]
+}

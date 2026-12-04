@@ -1,0 +1,17 @@
+{
+  "schema": "cain42.ksr9t.manifest.v1",
+  "study": "KSR-9T-P",
+  "bundle": "ksr9t-partial-observability-2026-12-02",
+  "entity": "FIRME AI CORPORATION",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+  "external_reproduction": "NOT_OBTAINED",
+  "external_reproductions": 0,
+  "generated_at": "2026-12-02T00:00:00Z",
+  "merkle_root": "0e3b94714bf36f1acfeadc559b921d0ceeda74ef7a1cb19efd969cdc9d51ed54",
+  "public_key_hex": "529323e353077efbba769e2cd2994bc97477c6a1250555111af73fdcad68c4c3",
+  "files": {
+    "KSR9T_POWERED_REPORT.json": "fb6186edee655d446bd1ef8059707e7dd369d338635143e5f78dfffc7a8dfd4f",
+    "verify_ksr9t_offline.py": "78bb46c8fe630fa9a77025ddff035ec9f04e4dc66e3892acc527107ebc05f618"
+  },
+  "signature_hex": "2563055526a637e6f725913d7b46bc09b5fcfe970333988ae7cdac8a6ecdbea2ab18051847b76c156928fccec8eb59612dcdc4612acc376bf0c9379ed6ca4d09"
+}

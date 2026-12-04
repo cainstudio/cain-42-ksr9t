@@ -1,0 +1,17 @@
+{
+ "schema": "cain42.study.manifest.v1",
+ "study": "ksr9t",
+ "files": {
+  "KSR9T_REPORT.json": "2ba82912a8c93e12c3deb515a48aee04c749d8c5b7ce840c51921d01a063c31b",
+  "KSR9T_VERIFICATION_RESULTS.json": "1499be8edac217303e0700379b6725c224dfd1c242feddb0eaac85de1a600f89",
+  "KSR9T_TAMPER.json": "eebb553d8d58e3bfd44dcc6d56a5a059196e10ea165d1f093ee8a2bc45981f4b",
+  "KSR9T_POWERED_REPORT.json": "fb6186edee655d446bd1ef8059707e7dd369d338635143e5f78dfffc7a8dfd4f",
+  "bundle/VERIFICATION_RESULTS.json": "1499be8edac217303e0700379b6725c224dfd1c242feddb0eaac85de1a600f89",
+  "bundle/MANIFEST.json": "33a2268b92386bba3b23fdd1b30247dc2362af371584fbf0082c4a39193621e5",
+  "bundle/verify_ksr9t_offline.py": "78bb46c8fe630fa9a77025ddff035ec9f04e4dc66e3892acc527107ebc05f618",
+  "bundle/TAMPER.json": "eebb553d8d58e3bfd44dcc6d56a5a059196e10ea165d1f093ee8a2bc45981f4b",
+  "bundle/KSR9T_POWERED_REPORT.json": "fb6186edee655d446bd1ef8059707e7dd369d338635143e5f78dfffc7a8dfd4f",
+  "bundle/MERKLE_ROOT.txt": "b0ca1a06d949ad6b15b1b899290c72c849bfcbdab38d281a83da90e09fe1577d"
+ },
+ "count": 10
+}
